@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Category__c</fullName>
+    <description>Type of service request. Drives automatic queue assignment.</description>
+    <inlineHelpText>Pick the request type. Card requests go to Card Services; Address Change and Nominee Update go to Account Services; everything else goes to the General Branch Queue.</inlineHelpText>
+    <label>Category</label>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Address Change</fullName>
+                <default>false</default>
+                <label>Address Change</label>
+            </value>
+            <value>
+                <fullName>Cheque Book Request</fullName>
+                <default>false</default>
+                <label>Cheque Book Request</label>
+            </value>
+            <value>
+                <fullName>Statement Copy</fullName>
+                <default>false</default>
+                <label>Statement Copy</label>
+            </value>
+            <value>
+                <fullName>Card Block/Unblock</fullName>
+                <default>false</default>
+                <label>Card Block/Unblock</label>
+            </value>
+            <value>
+                <fullName>Nominee Update</fullName>
+                <default>false</default>
+                <label>Nominee Update</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

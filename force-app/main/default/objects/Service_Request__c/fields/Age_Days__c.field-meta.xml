@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Age_Days__c</fullName>
+    <description>Days from creation to resolution, or to today while the request is still open.</description>
+    <formula>IF(
+  OR(ISPICKVAL(Status__c, &quot;Resolved&quot;), ISPICKVAL(Status__c, &quot;Closed&quot;)),
+  IF(
+    ISBLANK(Resolved_Date__c),
+    TODAY() - DATEVALUE(CreatedDate),
+    DATEVALUE(Resolved_Date__c) - DATEVALUE(CreatedDate)
+  ),
+  TODAY() - DATEVALUE(CreatedDate)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Age (Days)</label>
+    <precision>18</precision>
+    <scale>0</scale>
+    <type>Number</type>
+</CustomField>

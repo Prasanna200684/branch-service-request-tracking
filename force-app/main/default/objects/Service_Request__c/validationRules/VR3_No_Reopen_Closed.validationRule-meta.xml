@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR3_No_Reopen_Closed</fullName>
+    <active>true</active>
+    <description>Blocks changing the status of a Closed request.</description>
+    <errorConditionFormula>AND(
+  NOT(ISNEW()),
+  ISCHANGED(Status__c),
+  ISPICKVAL(PRIORVALUE(Status__c), &quot;Closed&quot;)
+)</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>Closed requests cannot be reopened. Create a new request.</errorMessage>
+</ValidationRule>

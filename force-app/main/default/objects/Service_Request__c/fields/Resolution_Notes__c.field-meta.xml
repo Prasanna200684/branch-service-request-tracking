@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resolution_Notes__c</fullName>
+    <description>What was done to resolve the request. Required to resolve or close.</description>
+    <inlineHelpText>Record what action was taken. The customer may be emailed these notes.</inlineHelpText>
+    <label>Resolution Notes</label>
+    <length>32768</length>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>5</visibleLines>
+</CustomField>

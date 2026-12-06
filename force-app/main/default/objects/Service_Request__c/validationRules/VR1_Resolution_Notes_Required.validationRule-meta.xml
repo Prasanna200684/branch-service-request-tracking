@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR1_Resolution_Notes_Required</fullName>
+    <active>true</active>
+    <description>Resolution Notes are mandatory when resolving or closing a request.</description>
+    <errorConditionFormula>AND(
+  OR(ISPICKVAL(Status__c, &quot;Resolved&quot;), ISPICKVAL(Status__c, &quot;Closed&quot;)),
+  ISBLANK(Resolution_Notes__c)
+)</errorConditionFormula>
+    <errorDisplayField>Resolution_Notes__c</errorDisplayField>
+    <errorMessage>Enter Resolution Notes before resolving or closing.</errorMessage>
+</ValidationRule>

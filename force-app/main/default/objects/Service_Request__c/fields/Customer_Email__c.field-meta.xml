@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Email__c</fullName>
+    <description>Where status notifications are sent. Captured at the counter.</description>
+    <inlineHelpText>Email address used for Waiting on Customer and Resolved notifications.</inlineHelpText>
+    <label>Customer Email</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Email</type>
+</CustomField>
